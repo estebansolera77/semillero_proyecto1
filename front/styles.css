@@ -4,8 +4,8 @@
     box-sizing: border-box;
 }
 
-.contenedor{
-    background-color: blue;
-    width: 100%;
+ .body{
+    background: linear-gradient(-15deg,#E8A9BA 75%,#87ABCB 25% );
+    width: 100vh;
     height: 100vh;
-}
+ }
