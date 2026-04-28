@@ -4,14 +4,52 @@
     box-sizing: border-box;
 }
  .body{
-    background: linear-gradient(-15deg,#E8A9BA 80%,#87ABCB 20% );
+    background: linear-gradient(-25deg,#E8A9BA 70%,#87ABCB 30% );
     width: 100%;
     height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
  }
-
+.recipiente{
+    display: none;
+}
+.video{
+    display: none;
+}
+.aprender{
+    display: none;
+}
+.ver{
+    display: none;
+}
+.text{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 25%;
+}
+.medio{
+    font-family: sans-serif;
+    font-weight: 80;
+    letter-spacing: 7px;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.texto-big{
+    font-family: sans-serif;
+    font-weight: 900;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
 .contenido{
     background-color: transparent;
     width: 100%;
@@ -19,7 +57,6 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 360px
 }
 .header{
     display: flex;
@@ -47,6 +84,11 @@
     align-items: center;
     color: white;
 }
+.one{
+    height: 40%;
+    width: 90%;
+    background-color: white;
+}
 .busqueda{
     width: 50%;
     height: 80%;
@@ -70,7 +112,54 @@
     flex-direction: row;
     justify-content: space-around;
     border-radius: 11px;
-    
+}
+.contexto{
+    display: flex;
+    height: 80%;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+.imagen{
+    display: flex;
+    height: 50%;
+    width: 97%;
+    position: relative;
+    /* bottom: 100px; */
+}
+.text1{
+    display: flex;
+    height: 80%;
+    width: 100%;
+    flex-direction: column;
+}
+.text2{
+    display: flex;
+    height: 60%;
+    width: 100%;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+.two{
+    display: flex;
+    height: 50px;
+    width: 70%;
+    background-color: #f16e91;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 10px;
+    color: white;
+}
+.three{
+    color: white;
+    font-weight: bold;
 }
  @media(min-width: 768px){
     .body{
